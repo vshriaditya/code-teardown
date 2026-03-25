@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Teardown"
+  short_description: "Turn any codebase into an interactive single-page HTML course"
+  default_prompt: "Turn the provided codebase into a beautiful, self-contained HTML course that teaches how it works through visual modules, code-to-English translations, quizzes, diagrams, and glossary tooltips."
